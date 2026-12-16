@@ -1,22 +1,22 @@
 # Elements
 
-参考《几何原本》及其思想而制作的项目
+An interactive map inspired by Euclid’s *Elements*. Trace a mathematical idea back to its assumptions, then switch one off to see which arguments depend on it.
 
-> **已停用** · 原在线演示链接已失效，仍可在本地运行。
+> **Archived.** The online demo is no longer available. You can still run the app locally.
 
-![知识大厦全景，中间是分层依赖图，左侧可以开关基础规则，右侧显示选中节点的前提](output/playwright/edifice-global-map.png)
+![A layered map of mathematical ideas, with switches for assumptions on the left and the selected idea’s prerequisites on the right](output/playwright/edifice-global-map.png)
 
-## 本地体验
+## Try it locally
 
-在仓库根目录用 Python 3 启动静态服务器。
+From the repository root, start a local server with Python 3.
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-打开 <http://127.0.0.1:8000>，试试两种模式。
+Open <http://127.0.0.1:8000>. The interface is in Chinese and has two modes.
 
-- **观察**　关掉左侧的「命题与真值」，图中会有 35 个区域失去支持。点「全部恢复」即可还原。
-- **建造**　从第一关开始，判断哪些表达式有真假之分，再展开提示和参考答案自检。进度保存在当前浏览器。
+- **Observe.** Turn off “Propositions and Truth Values” (META. 1). The map highlights 35 areas that lose support. Use “Restore All” to reset the graph.
+- **Build.** In the first challenge, decide which expressions can be true or false. Reveal hints and check your reasoning against the answers. Your browser saves your progress.
 
-[全局路线](knowledge/edifice.json)和[几何翼](knowledge/manifest.json)都是教学原型。「失去支持」只表示图中预设的推导路径中断，仍可能存在其他证明。
+The [full map](knowledge/edifice.json) and [geometry section](knowledge/manifest.json) are teaching models. Losing support means a particular line of reasoning breaks. Other proofs may still exist.
